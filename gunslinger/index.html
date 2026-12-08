@@ -31,8 +31,8 @@
             type="font/woff2"
             crossorigin
         />
-      <script type="module" crossorigin src="./assets/index-DpTmfVro.js"></script>
-      <link rel="stylesheet" crossorigin href="./assets/index-BDUVCe-S.css">
+      <script type="module" crossorigin src="./assets/index-ItYjgC8M.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/index-tFhWehU0.css">
     </head>
     <body>
         <main class="screen home" id="screen-home" hidden>
@@ -108,6 +108,12 @@
                 </button>
                 <h1>Wanted</h1>
             </header>
+            <p
+                class="hint levels-hint"
+                id="levels-hint"
+                role="status"
+                hidden
+            ></p>
             <ul class="level-grid" id="level-grid"></ul>
         </main>
 
@@ -222,6 +228,9 @@
                         <button class="btn primary" id="retry" type="button">
                             Retry
                         </button>
+                        <button class="btn" id="watch" type="button">
+                            Watch
+                        </button>
                         <button class="btn" id="next" type="button" hidden>
                             Next level
                         </button>
@@ -231,6 +240,63 @@
                     </div>
                 </div>
             </div>
+        </main>
+        <main class="screen play watch" id="screen-watch" hidden>
+            <div class="stage" id="watch-stage"></div>
+            <header class="strip top">
+                <div class="watch-head">
+                    <p class="watch-title" id="watch-title"></p>
+                    <button class="btn small" id="watch-share" type="button">
+                        Share
+                    </button>
+                </div>
+                <p class="watch-result" id="watch-result"></p>
+                <p class="watch-note" id="watch-note" hidden>
+                    Played under older rules, may differ.
+                </p>
+                <p
+                    class="watch-toast"
+                    id="watch-toast"
+                    role="status"
+                    hidden
+                ></p>
+            </header>
+            <footer class="strip bottom">
+                <div class="scrub">
+                    <input
+                        type="range"
+                        id="watch-scrub"
+                        min="0"
+                        max="0"
+                        step="1"
+                        value="0"
+                        aria-label="Timeline"
+                    />
+                    <div class="scrub-ticks" id="watch-ticks"></div>
+                </div>
+                <div class="controls watch-controls">
+                    <button
+                        class="btn small icon"
+                        id="watch-back"
+                        type="button"
+                        aria-label="Back"
+                    >
+                        ‹
+                    </button>
+                    <button class="btn primary" id="watch-play" type="button">
+                        ▶ Play
+                    </button>
+                    <span class="watch-time" id="watch-time"></span>
+                    <button
+                        class="btn small"
+                        id="watch-speed"
+                        type="button"
+                        aria-label="Speed"
+                    >
+                        1x
+                    </button>
+                </div>
+            </footer>
         </main>
         <div
             class="sheet"
