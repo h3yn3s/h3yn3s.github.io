@@ -31,8 +31,8 @@
             type="font/woff2"
             crossorigin
         />
-      <script type="module" crossorigin src="./assets/index-4LT0vGAj.js"></script>
-      <link rel="stylesheet" crossorigin href="./assets/index-Cx0mvpHi.css">
+      <script type="module" crossorigin src="./assets/index-D4d0xxo6.js"></script>
+      <link rel="stylesheet" crossorigin href="./assets/index-D5rgf9xo.css">
     </head>
     <body>
         <main class="screen home" id="screen-home" hidden>
@@ -135,7 +135,12 @@
                     ><span class="pips" id="ammo"></span
                     ><span class="rel" id="rel"></span
                 ></span>
-                <span class="stat clock" id="clock">0.0s</span>
+                <span class="readout"
+                    ><span class="clock" id="clock" aria-label="Time">0.0s</span
+                    ><span class="walk" id="walk" aria-label="Distance"
+                        >0.0 m</span
+                    ></span
+                >
             </header>
             <footer class="strip bottom" id="strip-bottom">
                 <p class="hint" id="hint" role="status"></p>
@@ -215,8 +220,8 @@
                         <span class="badge" id="result-badge" hidden
                             >One-shot</span
                         >
-                        <p class="new-best" id="result-new" hidden>New best!</p>
-                        <dl class="result-stats">
+                        <ol class="tally" id="result-tally" hidden></ol>
+                        <dl class="result-stats" id="result-stats">
                             <dt>Time</dt>
                             <dd id="result-time"></dd>
                             <dt>Plays</dt>
@@ -224,19 +229,30 @@
                             <dt>Distance</dt>
                             <dd id="result-dist"></dd>
                         </dl>
+                        <p class="new-best" id="result-new" hidden>New best!</p>
                         <p class="result-prev" id="result-prev" hidden></p>
-                        <button class="btn primary" id="retry" type="button">
-                            Retry
-                        </button>
-                        <button class="btn" id="watch" type="button">
-                            Watch
-                        </button>
-                        <button class="btn" id="next" type="button" hidden>
-                            Next level
-                        </button>
-                        <button class="btn" type="button" data-back="#/levels">
-                            Levels
-                        </button>
+                        <div class="result-btns">
+                            <button
+                                class="btn primary"
+                                id="retry"
+                                type="button"
+                            >
+                                Retry
+                            </button>
+                            <button class="btn" id="next" type="button" hidden>
+                                Next level
+                            </button>
+                            <button class="btn" id="watch" type="button">
+                                Watch
+                            </button>
+                            <button
+                                class="btn"
+                                type="button"
+                                data-back="#/levels"
+                            >
+                                Levels
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
